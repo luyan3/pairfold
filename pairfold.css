@@ -1,6 +1,6 @@
 @font-face{
   font-family:Bricolage;
-  src:url(assets/BricolageGrotesque.ttf) format("truetype");
+  src:url(assets/BricolageGrotesque.woff2) format("woff2");
   font-weight:200 800;
   font-display:swap;
 }
