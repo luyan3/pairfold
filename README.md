@@ -80,3 +80,7 @@ python tests/reference.py
 Tests include an explicit four-index two-source sum, phase invariance, normalization, a 193 vs 385 point comparison and reproducible counting. [The independent check](tests/reference.py) integrates the complex pump over the real line and obtains purity from the fourth powers of the singular values. It compares five settings with the browser algorithm on the same collection grid.
 
 The simulation covers a single collected resonance pair in the low-gain limit. It omits multipair emission, detector backgrounds, propagation loss, polarization mismatch, timing jitter and nonideal frequency translation. It predicts conditional probabilities, not photon rates or fabricated-device performance.
+
+## License
+
+[MIT](LICENSE) © 2026 luyan3. The bundled Bricolage Grotesque font remains under the [SIL Open Font License 1.1](assets/OFL.txt).
