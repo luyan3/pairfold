@@ -1,7 +1,8 @@
 "use strict";
 const $ = id => document.getElementById(id);
 const model = window.Pairfold, initial = {...model.defaults, phase:0.8};
-let cfg = {...initial}, view="ridge", zh=navigator.language.startsWith("zh");
+const requested = new URLSearchParams(location.search).get("lang");
+let cfg = {...initial}, view="ridge", zh=/^zh/i.test(requested || navigator.language);
 let field, rows, savedPhase=initial.phase;
 let sampling=false, samples=[], seed=0;
 const t = (en,cn)=> zh ? cn : en;

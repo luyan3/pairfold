@@ -1,6 +1,6 @@
 # Pairfold
 
-[Open the experiment](https://luyan3.github.io/pairfold/) • [中文实验说明](docs/zh.md)
+[Open the experiment](https://luyan3.github.io/pairfold/) • [中文实验说明](docs/zh.md) · [8 photonics labs · 硅光实验手册](https://luyan3.github.io/mzi-studio/labs/#pairfold)
 
 Two photons leave one silicon ring. They give a perfect Hong–Ou–Mandel dip in this model. Build a second, identical ring and interfere one heralded photon from each. With the starting settings the visibility drops to **57.5%**.
 
