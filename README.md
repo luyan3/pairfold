@@ -38,6 +38,8 @@ const s = model.simulate(run.cfg, run.size, run.halfSpanGHz);
 console.log(s.purity, s.at(run.delayPs));
 ~~~
 
+[Trace out the idler with QuTiP](examples/qutip) to check the purity from the complex amplitude. Using the square root of the intensity alone gives 83.16% for both settings. The example also mixes the two settings, giving 63.92% visibility for the independent sources.
+
 ## Model
 
 Use ordinary frequency offsets $x,y$ in GHz from the signal and idler resonances. We assume perfect matching of the resonance centers to twice the pump frequency. For a power linewidth $w$, set $L_w(x)=(1-2ix/w)^{-1}$. The incident pump field is Gaussian. Its intracavity field and self-convolution are
