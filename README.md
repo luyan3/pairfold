@@ -21,6 +21,8 @@ Here the incident pump has a Gaussian intensity standard deviation of 1 GHz. The
 
 Drag on the delay plot or select the plot with Tab and use the arrow keys. **Sample counts** shows one binomial realization with 200 accepted trials at each of 41 delays for each arrangement. The input state is held fixed during a scan. Turn sampling off and on to increment the seed. Markers are simulated counts divided by 200. The cursor reads the noiseless curves.
 
+[What can zero coincidences in 200 trials tell us?](https://github.com/luyan3/pairfold/issues/1) · 200 次都没有符合事件，能说明什么？
+
 ## Files and use
 
 The browser version works offline. Download and extract this repository, then open [index.html](index.html). Everything runs on the device. The only bundled font is [Bricolage Grotesque](https://github.com/ateliertriay/bricolage), under the [SIL Open Font License](assets/OFL.txt).
